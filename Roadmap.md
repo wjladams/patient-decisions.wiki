@@ -1,4 +1,3 @@
-# Overview
 The following are the main versions and their key features:
 
 * **Version 0.1**: The tablet app runs both on a tablet and in the emulator and we can input demographic data
