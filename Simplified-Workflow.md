@@ -1,3 +1,6 @@
+The following steps are the beginning to end usage of the app, in simplified form:
+
+
 1. Landing page for physician (or assistant) to put in demographic and tech info
 2. Welcome screen to app for patient
 3. Describe what we are going to do (the 3 steps)
